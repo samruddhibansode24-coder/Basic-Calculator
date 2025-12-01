@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Times New Roman", serif;
+}
+.container {
+    min-height: 100vh;
+    max-width: 100vw;
+    background: #969bb3; /* Light grayish-blue background */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.calculator {
+    background: #171717; /* Dark background for a modern look */
+    padding: 17px;
+    border-radius: 25px; /* Rounded edges for smooth design */
+}
+
+.calculator h1 {
+    text-align: center;
+    font-weight: 750;
+    color: #fff;
+    margin-bottom: 11px;
+    text-decoration: underline;
+}
+
+/* Input display area */
+.calculator input {
+    font-family: 'digital-7';
+    width: 320px;
+    padding: 20px;
+    margin: 6px;
+    background: transparent;
+    border: 2px solid #505054;
+    border-radius: 20px; 
+    outline: none;
+    font-size: 45px;
+    text-align: right;
+    color: #fff;
+    background-color: rgb(165, 154, 154);
+}
+
+/* Custom font for digital-style numbers */
+@font-face {
+    font-family: 'digital-7';
+    src: url(fonts/digital-7.ttf);
+    font-style: normal;
+}
+
+/* Placeholder text styling */
+.calculator input::placeholder {
+    color: #fff;
+}
+
+/* Button styling */
+button {
+    font-family: 'digital-7';
+    border: none;
+    outline: none;
+    width: 62px;
+    height: 60px;
+    border-radius: 12px;
+    background: linear-gradient(#2f2f2f, #3f3f3f); /* Dark gradient effect */
+    box-shadow: inset -8px 0 8px rgba(0, 0, 0, 0.15),
+                inset 0 -8px 8px rgba(0, 0, 0, 0.25),
+                0 0 0 2px rgba(0, 0, 0, 0.75),
+                10px 20px 25px rgba(0, 0, 0, 0.4);
+    position: relative;
+    font-size: 25px;
+    color: #fff;
+    margin: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out; /* Smooth effect */
+}
+
+/* Button click effect */
+.calculator button:active {
+    filter: brightness(1.5);
+}
+
+/* Hover effects */
+button:hover {
+    filter: brightness(1.2);
+    transform: scale(1.05);
+}
+
+/* Special buttons */
+.calculator button.clear {
+    background: #f00;
+}
+
+.calculator button.main {
+    background: orange;
+}
+
+.enter {
+    width: 150px;
+    background: orange;
+}
+
+/* Operator buttons */
+.operator {
+    background: #4b4e5d; 
+}
+
+/* Responsive Design */
+
+/* Mobile screen adjustments */
+@media only screen and (max-width: 500px) {
+    .calculator {
+        max-height: fit-content;
+    }
+
+    button {
+        width: 50px; /* Reduce button size for smaller screens */
+        height: 50px;
+        font-size: 1.2em;
+    }
+
+    .enter {
+        width: 120px;
+    }
+
+    .calculator input {
+        width: 270px;
+        font-size: 35px;
+    }
+}
+
+/* Tablet screen adjustments */
+@media only screen and (min-width: 501px) and (max-width: 980px) {
+    .calculator {
+        max-height: fit-content;
+    }
+}
